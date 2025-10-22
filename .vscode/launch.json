@@ -1,0 +1,21 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "3kt_RequestionTest",
+            "request": "launch",
+            "type": "al",
+            "environmentType": "Sandbox",
+              "environmentName": "REP_Sandbox_Dev_Test",
+            "tenant": "75e685ba-f66c-4869-bbf7-6832f88a6b34",
+             "startupObjectId": 50130,
+            "startupObjectType": "Page",
+            "breakOnError": "All",
+            "launchBrowser": true,
+            "enableLongRunningSqlStatements": true,
+            "enableSqlInformationDebugger": true,
+            "schemaUpdateMode": "ForceSync"
+        }
+    ]
+}
+ 
